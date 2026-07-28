@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "517664466086",
+    "project_id": "buscandoamoreterno-d6d42",
+    "storage_bucket": "buscandoamoreterno-d6d42.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517664466086:android:b592a30d776255ef07c067",
+        "android_client_info": {
+          "package_name": "com.buscandoamoreterno"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk0mc7Y1BDOAUZWWCGXGZEsC4mLjh_5HI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

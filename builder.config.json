@@ -1,0 +1,6 @@
+{
+  "projectName": "buscando-mobile2",
+  "entryPoint": "app",
+  "framework": "react-native-expo",
+  "editor": "vscode"
+}
